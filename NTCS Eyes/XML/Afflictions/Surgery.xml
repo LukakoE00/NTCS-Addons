@@ -89,25 +89,6 @@
     </Effect>
   </Affliction>
 
-  <!-- Eye Connector -->
-  <Affliction 
-    identifier="sr_eyeconnector" 
-    
-    limbspecific="false" 
-    indicatorlimb="Head" 
-    type="eye_surgery" 
-    isbuff="true" 
-    healableinmedicalclinic="false"
-    iconcolors="84,211,211,255"
-
-    showinhealthscannerthreshold="100"
-    showiconthreshold="0"
-    maxstrength="100">
-
-    <icon texture="%ModDir%/Textures/AfflictionIcons.png" origin="0.5281679,0.5096357" sourcerect="513,513,128,128" />
-    <Effect minstrength="0" maxstrength="100" strengthchange="30" />
-  </Affliction>
-
   <!-- Cornea Incision -->
   <Affliction 
     identifier="sr_corneaincision" 
