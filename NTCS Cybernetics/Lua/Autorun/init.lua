@@ -30,12 +30,12 @@ if (Game.IsMultiplayer and SERVER) or not Game.IsMultiplayer then
 		end
 
 		-- Lua Content Scripts SP/MP:
-		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/empexplosionpatch.lua")
-		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/humanupdate.lua")
-		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/items.lua")
+		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/EMPExplosionPatch.lua")
+		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/HumanUpdate.lua")
+		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/Items.lua")
 		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/SharedItems.lua")
-		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/ondamaged.lua")
-		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/helperfunctions.lua")
+		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/OnDamaged.lua")
+		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/HelperFunctions.lua")
 		dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/CharacterPatches.lua")
 
 		-- Hook a function to NTCS Pre-HumanUpdate
@@ -66,5 +66,5 @@ else
 end
 
 Timer.Wait(function()
-	dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/configdata.lua")
+	dofile(NTCS_Cybernetics.Path .. "/Lua/Scripts/ConfigData.lua")
 end, 1)
