@@ -379,49 +379,6 @@ end
 
 itemLoader:Register("it_organiclens", OrganicLens)
 
--- Eye Connectors
-local EyeConnector = function (d)
-
-	local item = d.item
-	local usingCharacter = d.user.Human
-	local targetCharacter = d.target.Human
-	local targetLimb = d.targetLimb
-
-	local limb = LimbType.Head
-	--check if the item is used on the head
-	if targetLimb.type ~= limb then
-		return
-	end
-	--check if surgery can be performed
-	if not NTCS.HF.CanPerformSurgeryOn(targetCharacter) then
-		return
-	end
-
-	--application
-	if --check if eye(s) removed, lid open
-		(NTCS.HF.HasAffliction(targetCharacter, "sr_removedeyes") or NTCS.HF.HasAffliction(targetCharacter, "sr_removedeye"))
-		and NTCS.HF.HasAffliction(targetCharacter, "sr_heldlid")
-	then
-		local skillrequired = 45
-		--check for skill requirement
-		if NTCS.HF.GetSkillRequirementMet(usingCharacter, "medical", skillrequired) then
-			--apply connector
-			NTCS.HF.SetAfflictionLimb(
-				targetCharacter,
-				"sr_eyeconnector",
-				limb,
-				1 + NTCS.HF.GetSurgerySkill(usingCharacter) / 2,
-				usingCharacter
-			)
-			item.Condition = 0 --remove item
-		else --cause pain on fail
-			NTCS.HF.AddAfflictionLimb(targetCharacter, "severepain", limb, 10)
-		end
-	end
-end
-
-itemLoader:Register("it_eyeconnector", EyeConnector)
-
 -- Screwdriver
 local LensRemoval = function (d)
 
