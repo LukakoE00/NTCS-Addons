@@ -102,9 +102,9 @@
     
     <Holdable slots="Any,RightHand,LeftHand">
       <StatusEffect type="Always" target="This">
-        <SpawnItem identifier="antibloodloss1" spawnposition="SameInventory" spawnifnotininventory="true" spawnifinventoryfull="true"/>
-        <SpawnItem identifier="carbon" spawnposition="SameInventory" spawnifnotininventory="true" spawnifinventoryfull="true"/>
-        <SpawnItem identifier="organicfiber" spawnposition="SameInventory" spawnifnotininventory="true" spawnifinventoryfull="true"/>
+        <SpawnItem identifier="antibloodloss1" spawnposition="This" />
+        <SpawnItem identifier="carbon" spawnposition="This" />
+        <SpawnItem identifier="organicfiber" spawnposition="This" />
         <Remove />
       </StatusEffect>
     </Holdable>
