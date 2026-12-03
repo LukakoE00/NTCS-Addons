@@ -13,7 +13,6 @@ local EyeAfflictionIds = {
 	"sr_removedeye", 
 	"sr_heldlid", 
 	"sr_poppedeye", 
-	"sr_eyeconnector",
 	"sr_corneaincision", 
 	"sr_emulsification", 
 	"sr_eyedrops", 
@@ -106,7 +105,6 @@ function NTCS_Eyes.ApplyEyeItem(targetCharacter, usingCharacter, item)
 	if --check if eye(s) removed, lid open
 		(NTCS.HF.HasAffliction(targetCharacter, "sr_removedeyes") or NTCS.HF.HasAffliction(targetCharacter, "sr_removedeye"))
 		and NTCS.HF.HasAffliction(targetCharacter, "sr_heldlid", 99)
-		and NTCS.HF.HasAffliction(targetCharacter, "sr_eyeconnector", 99)
 	then
 		local skillrequired = 45
 
@@ -125,7 +123,6 @@ function NTCS_Eyes.ApplyEyeItem(targetCharacter, usingCharacter, item)
 						--check if eye affliction matches the item
 						if NTCS.HF.HasAffliction(targetCharacter, eye.type) then
 							NTCS.HF.SetAfflictionLimb(targetCharacter, "sr_removedeye", limb, 0, usingCharacter) --remove eye affliction
-							NTCS.HF.SetAfflictionLimb(targetCharacter, "sr_eyeconnector", limb, 0, usingCharacter) --remove eye connector affliction
 							NTCS.HF.SetAfflictionLimb(targetCharacter, "mc_mismatch", limb, 0, usingCharacter) --remove mismatch affliction
 
 							NTCS.HF.SetAfflictionLimb(targetCharacter, eye.type, limb, 100, usingCharacter) --add eye indicator affliction
@@ -135,7 +132,6 @@ function NTCS_Eyes.ApplyEyeItem(targetCharacter, usingCharacter, item)
 							item.Condition = 0 --remove item
 						else --if it doesn't; add eye+mismatch
 							NTCS.HF.SetAfflictionLimb(targetCharacter, "sr_removedeye", limb, 0, usingCharacter) --remove eye affliction
-							NTCS.HF.SetAfflictionLimb(targetCharacter, "sr_eyeconnector", limb, 0, usingCharacter) --remove eye connector affliction
 
 							NTCS.HF.SetAfflictionLimb(targetCharacter, "mc_mismatch", limb, 100, usingCharacter) --add mismatch affliction
 							NTCS.HF.SetAfflictionLimb(targetCharacter, eye.type, limb, 100, usingCharacter) --add eye affliction
@@ -148,7 +144,6 @@ function NTCS_Eyes.ApplyEyeItem(targetCharacter, usingCharacter, item)
 						if NTCS.HF.HasAffliction(targetCharacter, "sr_removedeyes") then
 							--add double eye
 							NTCS.HF.SetAfflictionLimb(targetCharacter, "sr_removedeyes", limb, 0, usingCharacter) --remove eye affliction
-							NTCS.HF.SetAfflictionLimb(targetCharacter, "sr_eyeconnector", limb, 0, usingCharacter) --remove eye connector affliction
 							NTCS.HF.SetAfflictionLimb(targetCharacter, "mc_mismatch", limb, 0, usingCharacter) --remove mismatch affliction
 
 							NTCS.HF.SetAfflictionLimb(targetCharacter, "sr_removedeye", limb, 100, usingCharacter) --add eye affliction
