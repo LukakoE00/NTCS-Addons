@@ -49,7 +49,7 @@ Timer.Wait(function()
 
                 if name ~= nil then
                     local info = NTCS_Infections.Viruses[name]
-                    
+                    NTCS.HF.GiveItemPlusFunction(info.samplename, usingCharacter, postSpawnFunc, params)
                 else
                     NTCS.HF.GiveItemPlusFunction("emptyviralunk", usingCharacter, postSpawnFunc, params)
                 end

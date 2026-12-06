@@ -14,7 +14,7 @@
     indicatorlimb="Torso" 
     
     showinhealthscannerthreshold="999"
-    showiconthreshold="0"
+    showiconthreshold="999"
     maxstrength="10">
 
     <icon texture="%ModDir%/Images/AfflictionIcons.png" sheetindex="4,4" sheetelementsize="128,128" origin="0,0" />
@@ -32,7 +32,9 @@
     limbspecific="false" 
     indicatorlimb="Torso" 
     
-    showinhealthscannerthreshold="700" showiconthreshold="700" maxstrength="10">
+    showinhealthscannerthreshold="999" 
+    showiconthreshold="999" 
+    maxstrength="10">
 
     <icon texture="%ModDir%/Images/AfflictionIcons.png" sheetindex="4,4" sheetelementsize="128,128" origin="0,0" />
   </Affliction>
