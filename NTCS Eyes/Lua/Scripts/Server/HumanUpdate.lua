@@ -218,7 +218,6 @@ end
 local UpdateLessBehaviour = {
 	"sr_heldlid",
 	"sr_poppedeye",
-	"sr_eyeconnector",
 	"sr_corneaincision",
 	"sr_emulsification",
 	"mc_correctives",

@@ -94,30 +94,21 @@
     <SkillRequirementHint identifier="medical" level="80" />
   </Item>
 
-  <!-- Eye Connector -->
+  <!-- Eye Connector [REMOVED] -->
   <Item identifier="it_eyeconnector" aliases="eyegel,muscleconnectors,nerveconnectors" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" scale="0.2" useinhealthinterface="True" impactsoundtag="impact_soft" cargocontaineridentifier="mediccrate" impacttolerance="5.5" Tags="smallitem,medical,eyesurgery,surgery,surgerytool">
-    <PreferredContainer secondary="wreckmedcab,abandonedmedcab,piratemedcab" amount="1" spawnprobability="0.1" />
-    
-    <Price baseprice="150" soldbydefault="false">
-      <Price storeidentifier="merchantmedical" minavailable="2" sold="true" />
-    </Price>
-
-    <Fabricate suitablefabricators="medicalfabricator" requiredtime="9">
-      <RequiredSkill identifier="medical" level="50" />
-      <RequiredItem identifier="antibloodloss1" />
-      <RequiredItem identifier="carbon" />
-      <RequiredItem identifier="organicfiber" />
-    </Fabricate>
 
     <Sprite texture="%ModDir%/Textures/ItemIcons.png" sourcerect="0,896,128,128" depth="0.6" origin="0.5,0.5" />
     <Body width="60" height="20" density="20" />
     
     <Holdable slots="Any,RightHand,LeftHand">
-      <StatusEffect type="OnBroken" target="This">
+      <StatusEffect type="Always" target="This">
+        <SpawnItem identifier="antibloodloss1" spawnposition="This" />
+        <SpawnItem identifier="carbon" spawnposition="This" />
+        <SpawnItem identifier="organicfiber" spawnposition="This" />
         <Remove />
       </StatusEffect>
     </Holdable>
-    <SkillRequirementHint identifier="medical" level="35" />
+    
   </Item>
 </Items>
 </Override>
