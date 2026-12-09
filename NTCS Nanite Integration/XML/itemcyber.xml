@@ -21,7 +21,7 @@
       <StatusEffect type="OnUse" target="This" Condition="-100.0" disabledeltatime="true" />
       <StatusEffect tags="medical" type="OnUse" target="UseTarget" checkconditionalalways="true" duration="1">
         <Sound file="Content/Items/Medical/Syringe.ogg" range="500" />
-        <Hook name="NTNanApplyNanite" id="mechfixnanite" amount="1" />
+        <Hook name="NTNanApplyNanite" id="mechfixnanite" amount="2" />
         <!-- <Affliction identifier="mechfixnanite" amount="1" /> -->
         <Affliction identifier="blunttrauma" amount="10" />
       </StatusEffect>
