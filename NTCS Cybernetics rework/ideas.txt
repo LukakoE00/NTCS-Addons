@@ -1,5 +1,5 @@
 Keep the organs the way they are, might need new icons
-Tier 1 organs get 1 module slot, tier 2 organs get 2 slots.
+Tier 1 organs get 1 module slot, tier 2 organs get 2 slots (not sure about this one).
 
 **Subdermal Armor**
 Add a subdermal armor implant. It can be grafted on the torso.
@@ -7,35 +7,57 @@ It transforms a certain amount of gunshot wound into blunt force trauma and redu
 It stops foreign body from appearing on the torso.
 The armor gets slowly damaged until it is gone. It then need to be reinserted. Might also add a repair surgery with ballistic fiber.
 The armor needs to be removed to do surgery inside the torso.
-Has 1 module slot.
+Has 1 core module slot.
 
 **Spinal Hydraulic System**
 Add a Spinal Hydraulic System implant. It can be grafted on the torso.
-Greatly reduces the chances of broken spine or neck.
-Has 1 module slot.
+Changes the spine and head specific afflictions to work similarly to the cyberlimbs, with a need to use item to repair it.
+Has 1 core module slot.
 
 =======================================
 
-Might need to change whats following depending on what the DLC adds.
+Peg leg, hook arm, bikehorn arm will remain what they are.
+Other vanilla and DLC prosthetics will be turned into modules:
+ - Armblade becomes the alien blades module
+ - Flamer stay as flamer module
+ - Harpoon stay as harpoon module
+ - HMG stay as HMG module
+ - Kinetic Hammer becomes a deployable hammer module (might act like Reinhardt's hammer with extra damage based on speed)
+ - Underwater scooter becomes the micro propellers
+ - Utility stay as Utility module
+ - BOLT-3000 becomes a rare ultra speed module
+ - Propulsion IDK
 
-Add a simple cyberarm and cyberleg. Does not give any buff but uses Cybernetics afflictions. Has no module slot. Does not cost much
-For balance reason we might need to make those limbs less resistant than before.
+Add simple cyberlimb (overrides the cybernetics leg), no waterproof and no module slot but uses the custom affliction system.
 
-Add a modular cyberarm and cyberleg. Has multiple module slots that can change or improve the cyberlimb.
+Add modular cyberlimbs, 1 core slot and 1 extra slot. More waterproof but not completely. Uses the custom affliction system.
+
+Add superior modular cyberlimbs (name pending) (with the DLC, they override the Descendants limbs), 1 core slot and 2 extra slots.
+Waterproof and more physically resistant. Uses the custom affliction system (might have their own with different item to fix it)
 
 =======================================
+
+Stats ONLY modules can be tuned with the screwdriver, giving more of one stat but also gives a debuff. First level should never have any downsides.
+Add a rare item to overclock modules to a level above with minimal downside.
 
 **Modules**
 Any cyberlimb:
  - Fortified plating: makes the limb more resistant to damage but gives debuffs (lower attack speed on arms, lower move speed on legs)
- - Upgraded servomotors: higher attack speed on arms, higher move speed on legs
- 
+ - Upgraded servomotors: higher attack speed on arms, higher move speed on legs; higher tuning might make them more vulnerable.
+ - Waterproof
  
 Cyberarm specific:
- - Microgenerators: The first attack every X seconds stuns enemies in a radius.
- - Gyroscopic stabilizer: Greatly reduces weapon inacurracy.
- - Alien blades: Add a usable blade inside the arms. Make damage types interesting to justify usage.
-
+    Core :
+     - Alien blades: Add a usable blade inside the arms. Make damage types interesting to justify usage.
+     - Flamer
+     - HMG
+     - Kinetic Hammer
+     - Utility
+     - Harpoon
+    
+    Extra :
+     - Microgenerators: The first attack every X seconds stuns enemies in a radius.
+     - Gyroscopic stabilizer: Greatly reduces weapon inacurracy.
  
 Cyberleg specific:
  - Micro propellers: More Water move speed.
