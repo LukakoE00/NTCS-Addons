@@ -114,7 +114,7 @@ end
 
 Timer.Wait(function()
     NTCS_Infections.Viruses = {
-        europancough = NTCS_Infections.VirusInfo(1, "NTCS_Infections_europanChance ", 0.4, 0.05, {afremdesivir = 1/10}, NTCS_Infections.med_viral, 0.6, 1, "europanviralunk", "afeuropanvac", "europancough"),
+        europancough = NTCS_Infections.VirusInfo(1, "NTCS_Infections_europanChance", 0.4, 0.05, {afremdesivir = 1/10}, NTCS_Infections.med_viral, 0.6, 1, "europanviralunk", "afeuropanvac", "europancough"),
         influenza = NTCS_Infections.VirusInfo(2, "NTCS_Infections_influenzaChance", 0.35, 0.05, {afzincsupplement = 4/5}, NTCS_Infections.med_viral, 0.4, 0.9, "fluviralunk", "affluvac", "influenza"),
         commoncold = NTCS_Infections.VirusInfo(3, "NTCS_Infections_coldChance", 0.3, 0.05, {afzincsupplement = 3/4}, NTCS_Infections.med_viral, 0.2, 0.8, "coldviralunk", "NONE", "commoncold"),
     }
