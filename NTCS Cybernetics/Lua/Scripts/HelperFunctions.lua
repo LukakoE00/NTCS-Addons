@@ -75,7 +75,7 @@ function NTCS_Cybernetics.HF.RemoveCyberOnlyAfflictions(character, limbtype)
 
 	local normalized = NTCS.HF.NormalizeLimbType(limbtype)
 
-	for _, id in ipairs(CyberDamageAfflictions) do
+	for _, id in ipairs(AugmentLimbAfflictions) do
 		if NTCS.HF.HasAfflictionLimb(character, id, normalized, 0.1) then
 			NTCS_Cybernetics.UncyberifyLimb(character, limbtype)
 			return true
