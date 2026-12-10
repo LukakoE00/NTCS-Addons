@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="NTCS Thermal" modversion="1.0.4h4" corepackage="False" steamworkshopid="3821023763" gameversion="1.15.34.1" AccentColor="{R:255 G:255 B:255 A:255}">
+<contentpackage name="NTCS Thermal" modversion="1.0.5h4" corepackage="False" steamworkshopid="3821023763" gameversion="1.15.38.1" AccentColor="{R:255 G:255 B:255 A:255}">
   <Dependency identifier="neurotrauma" names="" ids="3744761298" SteamAppIds="" isoptional="False" order="Above" />
   <Afflictions file="%ModDir%/XML/ThermAfflictions.xml" />
   <Afflictions file="%ModDir%/XML/OverrideAfflictions.xml" />

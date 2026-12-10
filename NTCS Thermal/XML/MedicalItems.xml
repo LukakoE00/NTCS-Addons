@@ -4,7 +4,8 @@
     <!--                       Warmth and Stuff                     -->
     <!--HeatPads-->
     <Item name="Heatpads" identifier="heatpads" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="16" cargocontaineridentifier="mediccrate" Tags="smallitem,medical" description="An easy to store patch used for heating up cold tissue." useinhealthinterface="True" scale="0.2" impactsoundtag="impact_soft" RequireAimToUse="True">
-      <PreferredContainer primary="medcab" minamount="6" maxamount="15" spawnprobability="1" />
+      <PreferredContainer primary="medtoolbox" minamount="0" maxamount="4" spawnprobability="1" />
+      <!--<PreferredContainer primary="medcab" minamount="6" maxamount="15" spawnprobability="1" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="2" maxamount="6" spawnprobability="0.15" />
       <PreferredContainer primary="outpostmedcompartment" minamount="10" maxamount="16" spawnprobability="0.05" />
       <Fabricate suitablefabricators="medicalfabricator" amount="4" requiredtime="10">
@@ -195,7 +196,8 @@
     <!--                       Medicine                      -->
     <!--Alteplase-->
     <Item name="Alteplase" identifier="alteplase" category="Medical" maxstacksize="16" maxstacksizecharacterinventory="8" cargocontaineridentifier="mediccrate" Tags="smallitem,medical" description="A thrombolytic agent used to break down blood clots formed in the body. Aids with pulmonary embolism." useinhealthinterface="True" scale="0.2" impactsoundtag="impact_soft" RequireAimToUse="True">
-      <PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />
+      <PreferredContainer primary="medtoolbox" minamount="0" maxamount="4" spawnprobability="1" />
+      <!--<PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="1" maxamount="7" spawnprobability="0.15" />
       <PreferredContainer primary="outpostmedcompartment" minamount="3" maxamount="4" spawnprobability="0.05" />
       <Fabricate suitablefabricators="medicalfabricator" amount="4" requiredtime="10">
@@ -231,7 +233,8 @@
     </Item>
     <!--Furosemide-->
     <Item name="Furosemide" identifier="furosemide" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="16" cargocontaineridentifier="mediccrate" Tags="smallitem,medical" description="Used to treat pulmonary edema and lower blood pressure." useinhealthinterface="True" scale="0.2" impactsoundtag="impact_soft" RequireAimToUse="True">
-      <PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />
+      <PreferredContainer primary="medtoolbox" minamount="0" maxamount="5" spawnprobability="1" />
+      <!--<PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="1" maxamount="7" spawnprobability="0.15" />
       <PreferredContainer primary="outpostmedcompartment" minamount="3" maxamount="4" spawnprobability="0.05" />
       <Fabricate suitablefabricators="medicalfabricator" amount="4" requiredtime="10">
