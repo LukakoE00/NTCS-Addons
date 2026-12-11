@@ -361,7 +361,7 @@
       </Description>
 
       <Description tag="talentdescription.additionalskill">
-        <Replace tag="[amount]" value="111" color="gui.green" />
+        <Replace tag="[amount]" value="20" color="gui.green" />
         <Replace tag="[stattype]" value="stattypenames.helmskillbonus" color="gui.orange" />
       </Description>
 
@@ -381,7 +381,7 @@
       </Description>
       
       <Description tag="talentdescription.additionalskill">
-        <Replace tag="[amount]" value="222" color="gui.green" />
+        <Replace tag="[amount]" value="20" color="gui.green" />
         <Replace tag="[stattype]" value="stattypenames.medicalskillbonus" color="gui.orange" />
       </Description>
 
@@ -453,7 +453,7 @@
     </Talent>
 
     <!-- Im a surgeon not a showcase section - Assistant -->
-    <Talent identifier="ntsp_apprenticeship_assistant" nameidentifier="jobname.engineer">
+    <Talent identifier="ntsp_apprenticeship_assistant" nameidentifier="jobname.assistant">
       <Icon texture="Content/UI/MainIconsAtlas.png" sourcerect="640,256,128,128" origin="0.5,0.5" />
       <Description tag="talentdescription.apprenticeshipjob">
         <Replace tag="[job]" value="jobname.assistant" />
