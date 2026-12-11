@@ -448,7 +448,7 @@
         <ReduceAffliction identifier="psychosis" amount="5" />
       </StatusEffect>
       <Statuseffect type="OnActive" target="Character" interval="1" disabledeltatime="true">
-        <Conditional empAegis="gt 1" />
+        <Conditional grafting_emp="gt 1" />
         <Affliction identifier="grafting_blind1" amount="10" />
         <Affliction identifier="grafting_blind2" amount="10" />
         <Affliction identifier="grafting_blind3" amount="10" />
