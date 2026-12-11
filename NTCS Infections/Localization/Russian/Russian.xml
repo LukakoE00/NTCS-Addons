@@ -79,6 +79,19 @@
   <afflictiondescription.pusgreen>Из раны выделяется зеленоватый, зловонный гной.</afflictiondescription.pusgreen>
   <afflictionname.abscess>Абсцесс</afflictionname.abscess>
   <afflictiondescription.abscess>Под кожей образуется большая полость, заполненная гноем.</afflictiondescription.abscess>
+  <!-- Реплики NPC о симптомах -->
+  <npcdialogsym.necfasc_1>Кожа вокруг моей раны темнеет...</npcdialogsym.necfasc_1>
+  <npcdialogsym.necfasc_2>Конечность болит намного сильнее, чем должна, что-то её разъедает!</npcdialogsym.necfasc_2>
+  <npcdialogsym.necfasc_3>По коже расползается тёмное пятно с волдырями!</npcdialogsym.necfasc_3>
+  <npcdialogsym.pusyellow_1>Из моей раны сочится гной!</npcdialogsym.pusyellow_1>
+  <npcdialogsym.pusyellow_2>Из раны вытекает какая-то жёлтая жижа!</npcdialogsym.pusyellow_2>
+  <npcdialogsym.pusyellow_3>Кажется, моя рана загноилась!</npcdialogsym.pusyellow_3>
+  <npcdialogsym.pusgreen_1>Из моей раны сочится зелёный гной!</npcdialogsym.pusgreen_1>
+  <npcdialogsym.pusgreen_2>Моя рана ужасно воняет гнилью!</npcdialogsym.pusgreen_2>
+  <npcdialogsym.pusgreen_3>Из раны течёт что-то зелёное и мерзкое!</npcdialogsym.pusgreen_3>
+  <npcdialogsym.abscess_1>У меня под кожей вздувается болезненная шишка!</npcdialogsym.abscess_1>
+  <npcdialogsym.abscess_2>У меня пульсирующая шишка, полная гноя!</npcdialogsym.abscess_2>
+  <npcdialogsym.abscess_3>Что-то опухает у меня под кожей, и это очень больно!</npcdialogsym.abscess_3>
   <!-- Заболевания -->
   <afflictionname.pneumonia>Пневмония</afflictionname.pneumonia>
   <afflictiondescription.pneumonia></afflictiondescription.pneumonia>
