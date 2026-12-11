@@ -168,9 +168,11 @@
         <Replace tag="[itemname]" value="entityname.artificialbrain,entityname.brainjar" color="gui.orange" />
       </Description>
 
-      <Abilities>
-        <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="0.2" />
-      </Abilities>
+      <AbilityGroupEffect abilityeffecttype="None">
+        <Abilities>
+          <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="0.2" />
+        </Abilities>
+      </AbilityGroupEffect>
 
       <AddedRecipe itemidentifier="brainjar" />
       <AddedRecipe itemidentifier="artificialbrain" />
@@ -587,10 +589,14 @@
       <Icon texture="%ModDir%/Images/MainAtlas.png" sheetindex="6,0" sheetelementsize="128,128" />
 
       <Description tag="talentdescription.ntsp_injectorgeneral">
-        <Replace tag="[amount]" value="20" color="gui.green" />
+        <Replace tag="[amount]" value="25" color="gui.green" />
       </Description>
 
-      <CharacterAbilityGiveStat stattype="MedicalItemApplyingMultiplier" value="0.25" />
+      <AbilityGroupEffect abilityeffecttype="None">
+        <Abilities>
+          <CharacterAbilityGiveStat stattype="MedicalItemApplyingMultiplier" value="0.25" />
+        </Abilities>
+      </AbilityGroupEffect>
     </Talent>
 
     <!-- How do you do, fellow engineers? -->
