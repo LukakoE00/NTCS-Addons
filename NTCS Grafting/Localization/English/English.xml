@@ -301,4 +301,7 @@
 
   <!-- Tolerant DNA -->
   <talentname.tolerantdna>Tolerant DNA</talentname.tolerantdna>
+
+  <!-- Talent tree branch (added at runtime by CSharp/Shared/GraftingTalentTreeInjector.cs) -->
+  <talenttree.grafter>Grafter</talenttree.grafter>
 </infotexts>
