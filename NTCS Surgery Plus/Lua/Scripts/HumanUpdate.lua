@@ -74,7 +74,7 @@ function NTCS_SurgeryPlus.PreUpdateHuman(character)
 				charSterility = charSterility
 					+ 40 * NTCS.HF.BoolToNum(NTCS.HF.ItemHasTag(NTCS.HF.GetItemInHeadWear(targetcharacter), "sterile"))
 				-- add sterility from Ultrasonic Cleaner perk
-				if NTCS.HF.HasTalent(character, "ntsp_ultrasoniccleaner") then
+				if NTCS.HF.HasTalent(targetcharacter, "ntsp_ultrasoniccleaner") then
 					charSterility = charSterility + 30
 				end
 
