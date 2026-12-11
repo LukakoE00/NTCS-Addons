@@ -33,6 +33,7 @@ if (Game.IsMultiplayer and SERVER) or not Game.IsMultiplayer then
         dofile(NTCS_Infections.Path.."/Lua/Scripts/HelperFunctions.lua")
         dofile(NTCS_Infections.Path.."/Lua/Scripts/HumanUpdate.lua")
         dofile(NTCS_Infections.Path.."/Lua/Scripts/Items.lua")
+        dofile(NTCS_Infections.Path.."/Lua/Scripts/NPCDialog.lua")
 	end, 1)
 end
 
