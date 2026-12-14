@@ -126,7 +126,7 @@ function NTCS_SurgeryPlus.PostUpdateHuman(character)
 
 	-- medical licence talent
 	if NTCS.HF.HasTalent(character, "ntsp_brucereitzperk") then
-		NTHuman.Tags:SetTag(character, "organssellforfull")
+		NTCS.NTC.SetTag(character, "organssellforfull")
 		NTCS.NTC.SetMultiplier(character, "organrejectionchance", 0)
 	end
 end

@@ -458,7 +458,7 @@ local function ImplantOrgan(d, organ, graft)
     -- HasTag requires a NTHuman instance. Convert the current Character to NTHuman beforehand.
     local NTHuman = NTCS.Human.getNTHumanFromCharacter(usingCharacter)
     -- HATE. I HATE SURGERY PLUS. HATE. HATE.
-    if NTHuman ~= nil and NTHuman.Tags:HasTag("NTC", "organssellforfull") then
+    if NTHuman ~= nil and NTHuman.Tags:HasTag("tag", "organssellforfull") then
       OrganToExtract = organ.TransplantItem
     else
       OrganToExtract = organ.TransplantItem .. "_q1"

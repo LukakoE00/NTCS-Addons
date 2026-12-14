@@ -422,7 +422,7 @@ local function giveOrganic(item, usingCharacter, targetCharacter, damage, organN
 	-- Compat.HasTag requires a NTHuman instance. Convert the current Character to NTHuman beforehand.
     local NTHuman = NTCS.Human.getNTHumanFromCharacter(usingCharacter)
 	-- If the character has this tag present, adjust the spawned item to instead use its full priced variant.
-    if NTHuman ~= nil and NTHuman.Tags:HasTag("NTC", "organssellforfull") then
+    if NTHuman ~= nil and NTHuman.Tags:HasTag("tag", "organssellforfull") then
         transplantidentifier = organName .. "transplant"
     end
 
