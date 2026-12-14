@@ -63,6 +63,7 @@
       <!-- Bleeding & Bloodloss resistance -->
       <Effect minstrength="0" maxstrength="100" strengthchange="0" resistancefor="bleeding,bloodloss" minresistance="0" maxresistance="0.6">
         <StatusEffect target="Character" disabledeltatime="true" setvalue="true">
+          <Conditional abc_positive="lt 0.5" />
           <Affliction identifier="abc_positive" amount="100" />
           <!-- Cyberblood, fun for selfish compatibility, and prevents Cyberorgan rejection -->
           <Affliction identifier="o_negative" amount="0" />
