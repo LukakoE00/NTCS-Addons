@@ -29,10 +29,6 @@
         <StatusEffect type="OnSpawn" target="This" delay="0.5" stackable="false">
           <LuaHook name="NTCS_Pharmacy.OnPillSpawned" />
         </StatusEffect>
-
-        <StatusEffect type="Always" target="This" delay="20" stackable="false">
-          <LuaHook name="NTCS_Pharmacy.RefreshDescription" />
-        </StatusEffect>
       </Holdable>
     </Item>
 

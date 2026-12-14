@@ -39,3 +39,8 @@ if (Game.IsMultiplayer and SERVER) or not Game.IsMultiplayer then
         end
     end,1)
 end
+
+-- Clientside code (singleplayer included)
+if CLIENT then
+    dofile(NTCS_Pharmacy.Path.."/Lua/Scripts/ClientHooks.lua")
+end

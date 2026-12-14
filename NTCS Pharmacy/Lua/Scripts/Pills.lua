@@ -1007,8 +1007,6 @@ Hook.Add("NTCS_Pharmacy.OnPillSpawned", "NTCS_Pharmacy.OnPillSpawned", function 
     if item.HasTag("init") then return end
     -- the item still exists and hasnt been initiated, randomize!
 
-    NTCS_Pharmacy.RefreshPillDescription(pillItem)
-
     local config = GetRandomPillConfig()
 
     local identifier = item.Prefab.Identifier.Value
@@ -1032,18 +1030,6 @@ Hook.Add("roundStart", "NTCS_Pharmacy.RoundStart", function()
     Timer.Wait(function()
         NTCS_Pharmacy.RefreshAllPills()
     end,10000) -- maybe 10 seconds is enough?
-    
-end)
-
-Hook.Add("NTCS_Pharmacy.RefreshDescription", "NTCS_Pharmacy.RefreshDescription", function(effect, deltaTime, item, targets, worldPosition)
-    
-    if item == nil then return end
-
-    local config = NTCS_Pharmacy.TagsToPillconfig(NTCS.HF.SplitString(item.Tags,","))
-
-    if config.description == nil then return end
-
-    item.Description = config.description
     
 end)
 
