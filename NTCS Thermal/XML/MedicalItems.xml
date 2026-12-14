@@ -4,7 +4,8 @@
     <!--                       Warmth and Stuff                     -->
     <!--HeatPads-->
     <Item name="Heatpads" identifier="heatpads" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="16" cargocontaineridentifier="mediccrate" Tags="smallitem,medical" description="An easy to store patch used for heating up cold tissue." useinhealthinterface="True" scale="0.2" impactsoundtag="impact_soft" RequireAimToUse="True">
-      <PreferredContainer primary="medcab" minamount="6" maxamount="15" spawnprobability="1" />
+      <PreferredContainer primary="medtoolbox" minamount="0" maxamount="4" spawnprobability="1" />
+      <!--<PreferredContainer primary="medcab" minamount="6" maxamount="15" spawnprobability="1" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="2" maxamount="6" spawnprobability="0.15" />
       <PreferredContainer primary="outpostmedcompartment" minamount="10" maxamount="16" spawnprobability="0.05" />
       <Fabricate suitablefabricators="medicalfabricator" amount="4" requiredtime="10">
@@ -42,7 +43,8 @@
     <!--Warm Rags-->
     <Item name="Warm Rag" identifier="warm_rag" category="Medical" maxstacksize="8" maxstacksizecharacterinventory="1" cargocontaineridentifier="heatcontainer" Tags="smallitem,chem,medical,canexpire" useinhealthinterface="true" description="A damp warm rag, can be used to heat up cold tissue. Must be stored in a heating container." scale="0.2" impactsoundtag="impact_soft" RequireAimToUse="True">
       <Upgrade gameversion="0.10.0.0" scale="0.5" />
-      <PreferredContainer primary="medcab" minamount="2" maxamount="3" />
+       <PreferredContainer primary="warm_rag_holder" minamount="2" maxamount="3" />
+      <!--<PreferredContainer primary="medcab" minamount="2" maxamount="3" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="2" spawnprobability="0.35" />
       <PreferredContainer secondary="outpostmedcab" amount="1" spawnprobability="0.5" />
       <PreferredContainer secondary="outpostmedcompartment" amount="1" spawnprobability="0.2" />
@@ -89,7 +91,8 @@
     <!--Warm I.V Bags-->
     <Item name="Warm I.V Bag" identifier="warm_iv_bag" category="Medical" maxstacksize="8" maxstacksizecharacterinventory="1" cargocontaineridentifier="heatcontainer" Tags="smallitem,chem,medical,canexpire" useinhealthinterface="true" description="A heatable bag of I.V fluids, perfect for raising the core temperature of a patient. Must be stored in a heating container." scale="0.275" impactsoundtag="impact_soft" RequireAimToUse="True">
       <Upgrade gameversion="0.10.0.0" scale="0.5" />
-      <PreferredContainer primary="medcab" minamount="0" maxamount="2" />
+      <PreferredContainer primary="warm_rag_holder" minamount="2" maxamount="3" />
+      <!--<PreferredContainer primary="medcab" minamount="0" maxamount="2" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="1" spawnprobability="0.35" />
       <PreferredContainer secondary="outpostmedcab" amount="0" spawnprobability="0.5" />
       <PreferredContainer secondary="outpostmedcompartment" amount="0" spawnprobability="0.2" />
@@ -139,8 +142,8 @@
       <SkillRequirementHint identifier="medical" level="40" />
     </Item>
     <!--Heat Container-->
-    <Item name="Heating Container" identifier="heatcontainer" category="Equipment" maxstacksize="1" maxstacksizecharacterinventory="1" Tags="container,medical,smallitem,mobilecontainer,tool,toolbox,heating" showcontentsintooltip="true" description="A heating container used to keep items nice and warm." scale="0.5" impactsoundtag="impact_metal_heavy">
-      <PreferredContainer primary="medcab" minamount="0" maxamount="1" spawnprobability="1" />
+    <Item name="Heating Container" identifier="heatcontainer" category="Equipment" maxstacksize="1" maxstacksizecharacterinventory="1" Tags="container,medical,smallitem,mobilecontainer,tool,toolbox,heating,warm_rag_holder,warm_iv_bag_holder,warmiholder" showcontentsintooltip="true" description="A heating container used to keep items nice and warm." scale="0.5" impactsoundtag="impact_metal_heavy">
+      <PreferredContainer primary="medcab" minamount="1" maxamount="1" spawnprobability="1" />
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="0" maxamount="1" spawnprobability="0.15" />
       <Fabricate suitablefabricators="fabricator" amount="1" requiredtime="10">
         <SkillRequirementHint identifier="mechanical" level="20" />
@@ -193,7 +196,8 @@
     <!--                       Medicine                      -->
     <!--Alteplase-->
     <Item name="Alteplase" identifier="alteplase" category="Medical" maxstacksize="16" maxstacksizecharacterinventory="8" cargocontaineridentifier="mediccrate" Tags="smallitem,medical" description="A thrombolytic agent used to break down blood clots formed in the body. Aids with pulmonary embolism." useinhealthinterface="True" scale="0.2" impactsoundtag="impact_soft" RequireAimToUse="True">
-      <PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />
+      <PreferredContainer primary="medtoolbox" minamount="0" maxamount="4" spawnprobability="1" />
+      <!--<PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="1" maxamount="7" spawnprobability="0.15" />
       <PreferredContainer primary="outpostmedcompartment" minamount="3" maxamount="4" spawnprobability="0.05" />
       <Fabricate suitablefabricators="medicalfabricator" amount="4" requiredtime="10">
@@ -229,7 +233,8 @@
     </Item>
     <!--Furosemide-->
     <Item name="Furosemide" identifier="furosemide" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="16" cargocontaineridentifier="mediccrate" Tags="smallitem,medical" description="Used to treat pulmonary edema and lower blood pressure." useinhealthinterface="True" scale="0.2" impactsoundtag="impact_soft" RequireAimToUse="True">
-      <PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />
+      <PreferredContainer primary="medtoolbox" minamount="0" maxamount="5" spawnprobability="1" />
+      <!--<PreferredContainer primary="medcab" minamount="3" maxamount="10" spawnprobability="1" />-->
       <PreferredContainer primary="wreckmedcab,abandonedmedcab" minamount="1" maxamount="7" spawnprobability="0.15" />
       <PreferredContainer primary="outpostmedcompartment" minamount="3" maxamount="4" spawnprobability="0.05" />
       <Fabricate suitablefabricators="medicalfabricator" amount="4" requiredtime="10">
