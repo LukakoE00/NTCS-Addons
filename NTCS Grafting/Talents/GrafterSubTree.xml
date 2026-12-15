@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Not listed in filelist.xml on purpose: the game must not load this as a talent tree.
+  CSharp/Shared/GraftingTalentTreeInjector.cs reads it and adds the subtree to whatever
+  medicaldoctor talent tree is loaded (vanilla, Baroverhaul, ...), instead of overriding it.
+
+  "requires" and "blocks" are filled in at runtime from the specializations already in
+  that tree, so they don't need to name another mod's subtrees here.
+-->
+<SubTree identifier="grafter" type="specialization">
+  <TalentOptions>
+    <TalentOption identifier="graftingscience" />
+  </TalentOptions>
+  <TalentOptions>
+    <TalentOption identifier="physicaltherapist" />
+  </TalentOptions>
+  <TalentOptions>
+    <TalentOption identifier="cellfusing" />
+  </TalentOptions>
+  <TalentOptions>
+    <TalentOption identifier="tolerantdna" />
+  </TalentOptions>
+</SubTree>

@@ -14,7 +14,6 @@
 
     <!-- Talents -->
     <Talents file="%ModDir%/Talents/GraftingTalents.xml" />
-    <TalentTrees file="%ModDir%/Talents/GraftingTree.xml" />
 
     <!-- Afflictions -->
     <Afflictions file="%ModDir%/XML/Afflictions/GraftingAfflictions.xml" />
