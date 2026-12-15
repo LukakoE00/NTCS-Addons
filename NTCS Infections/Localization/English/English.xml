@@ -116,6 +116,23 @@
   <afflictionname.abscess>Abscess</afflictionname.abscess>
   <afflictiondescription.abscess>A large pocket of pus accumulates under the skin.</afflictiondescription.abscess>
 
+  <!-- ======================== NPC Symptom Dialog ======================== -->
+  <npcdialogsym.necfasc_1>The skin around my wound is turning dark...</npcdialogsym.necfasc_1>
+  <npcdialogsym.necfasc_2>My limb hurts way more than it should, something is eating away at it!</npcdialogsym.necfasc_2>
+  <npcdialogsym.necfasc_3>There's a dark, blistering patch spreading across my skin!</npcdialogsym.necfasc_3>
+
+  <npcdialogsym.pusyellow_1>One of my wounds is oozing pus!</npcdialogsym.pusyellow_1>
+  <npcdialogsym.pusyellow_2>There's yellow gunk leaking out of my wound!</npcdialogsym.pusyellow_2>
+  <npcdialogsym.pusyellow_3>I think one of my wounds is infected, it's full of pus!</npcdialogsym.pusyellow_3>
+
+  <npcdialogsym.pusgreen_1>One of my wounds is oozing green pus!</npcdialogsym.pusgreen_1>
+  <npcdialogsym.pusgreen_2>My wound smells absolutely rotten!</npcdialogsym.pusgreen_2>
+  <npcdialogsym.pusgreen_3>There's something green and foul leaking from my wound!</npcdialogsym.pusgreen_3>
+
+  <npcdialogsym.abscess_1>There's a painful lump swelling up under my skin!</npcdialogsym.abscess_1>
+  <npcdialogsym.abscess_2>I have a throbbing bump full of pus!</npcdialogsym.abscess_2>
+  <npcdialogsym.abscess_3>Something is swelling under my skin and it really hurts!</npcdialogsym.abscess_3>
+
   <!-- ======================== Vaccines ======================== -->
   <!-- Streptococcus Vaccine -->
   <afflictionname.afstrepvac>Streptococcus vaccine</afflictionname.afstrepvac>

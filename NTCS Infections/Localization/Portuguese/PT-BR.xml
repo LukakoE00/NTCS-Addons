@@ -116,6 +116,23 @@
   <afflictionname.abscess>Abscesso</afflictionname.abscess>
   <afflictiondescription.abscess>Uma grande bolsa de pus se acumula sob a pele.</afflictiondescription.abscess>
 
+  <!-- ======================== Falas de Sintomas dos NPCs ======================== -->
+  <npcdialogsym.necfasc_1>A pele ao redor do meu ferimento está ficando escura...</npcdialogsym.necfasc_1>
+  <npcdialogsym.necfasc_2>Meu membro está doendo muito mais do que deveria, algo está corroendo ele!</npcdialogsym.necfasc_2>
+  <npcdialogsym.necfasc_3>Tem uma mancha escura cheia de bolhas se espalhando pela minha pele!</npcdialogsym.necfasc_3>
+
+  <npcdialogsym.pusyellow_1>Uma das minhas feridas está soltando pus!</npcdialogsym.pusyellow_1>
+  <npcdialogsym.pusyellow_2>Tem uma gosma amarela saindo da minha ferida!</npcdialogsym.pusyellow_2>
+  <npcdialogsym.pusyellow_3>Acho que uma das minhas feridas infeccionou, está cheia de pus!</npcdialogsym.pusyellow_3>
+
+  <npcdialogsym.pusgreen_1>Uma das minhas feridas está soltando pus verde!</npcdialogsym.pusgreen_1>
+  <npcdialogsym.pusgreen_2>Minha ferida está com um cheiro podre!</npcdialogsym.pusgreen_2>
+  <npcdialogsym.pusgreen_3>Tem algo verde e fedido escorrendo da minha ferida!</npcdialogsym.pusgreen_3>
+
+  <npcdialogsym.abscess_1>Tem um caroço dolorido inchando debaixo da minha pele!</npcdialogsym.abscess_1>
+  <npcdialogsym.abscess_2>Estou com um caroço latejante cheio de pus!</npcdialogsym.abscess_2>
+  <npcdialogsym.abscess_3>Alguma coisa está inchando debaixo da minha pele e dói muito!</npcdialogsym.abscess_3>
+
   <!-- ======================== Vaccines ======================== -->
   <!-- Streptococcus Vaccine -->
   <afflictionname.afstrepvac>Vacina contra Streptococcus</afflictionname.afstrepvac>
