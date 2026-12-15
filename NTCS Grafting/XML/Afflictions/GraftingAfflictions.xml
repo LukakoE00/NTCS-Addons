@@ -503,7 +503,7 @@
     hideiconafterdelay="true"
     treatmentthreshold="1000"
 
-    huskedspeciesname="Husk_chimera"
+    huskedspeciesname="husk"
     transferbuffs="False"
     needsair="true"
     causespeechimpediment="false"
