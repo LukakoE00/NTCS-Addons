@@ -4,22 +4,22 @@
 NTCS_Grafting.CreatureDrops = {
     crawler = {
         { item = "grafting_CrawlerTail", chance = 0.119403 },
-        { item = "crawlerLungsAegis", chance = 0.119403 },
+        { item = "Lungs_Crawler", chance = 0.119403 },
     },
     crawlerhusk = {
         { item = "grafting_CrawlerTail", chance = 0.107463 },
-        { item = "crawlerLungsAegis", chance = 0.107463 },
+        { item = "Lungs_Crawler", chance = 0.107463 },
         { item = "Cells_Husk", chance = 0.1 },
     },
 
     mudraptor = {
         { item = "Cells_Mudraptor", chance = 0.37037 },
-        { item = "mudraptorLungsAegis", chance = 0.185185 },
+        { item = "Lungs_Mudraptor", chance = 0.185185 },
     },
 
     crawlerbroodmother = {
         { item = "Cells_Broodmother", chance = 0.545455 },
-        { item = "broodmotherLiverAegis", chance = 0.181818 },
+        { item = "Liver_Broodmother", chance = 0.181818 },
     },
 
     hammerhead = {
@@ -36,7 +36,7 @@ NTCS_Grafting.CreatureDrops = {
     },
 
     fractalguardian = {
-        { item = "fractalGuardianEyeAegis", chance = 0.625 },
+        { item = "Eye_FractalGuardian", chance = 0.625 },
     },
 
     endworm = {
@@ -44,12 +44,12 @@ NTCS_Grafting.CreatureDrops = {
     },
 
     latcher = {
-        { item = "latcherCellsAegis", chance = 0.333333 },
+        { item = "Cells_Latcher", chance = 0.333333 },
         { item = "grafting_LatcherTongue", chance = 0.333333 },
     },
 
     watcher = {
-        { item = "watcherEyeAegis", chance = 0.8 },
+        { item = "Eye_Watcher", chance = 0.8 },
     },
 
     bonethresher = {
@@ -63,7 +63,7 @@ NTCS_Grafting.CreatureDrops = {
 
     mantis = {
         { item = "Cells_Mantis", chance = 0.8 },
-        { item = "mantisLiverAegis", chance = 0.2 },
+        { item = "Liver_Mantis", chance = 0.2 },
     },
 
     orangeboy = {
@@ -72,7 +72,7 @@ NTCS_Grafting.CreatureDrops = {
 
     spineling_morbusine = {
         { item = "Cells_Viperling", chance = 0.6 },
-        { item = "viperlingLiverAegis", chance = 0.1 },
+        { item = "Liver_Viperling", chance = 0.1 },
     },
 
     husk = {
@@ -81,7 +81,7 @@ NTCS_Grafting.CreatureDrops = {
     husk_chimera = {
         { item = "grafting_HuskArm", chance = 0.25 },
         { item = "Cells_Husk", chance = 0.375 },
-        { item = "huskHeartAegis", chance = 0.125 },
+        { item = "Heart_Husk", chance = 0.125 },
     },
 }
 
