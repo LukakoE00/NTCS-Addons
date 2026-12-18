@@ -9,8 +9,8 @@ NTCS_Pharmacy.Path = table.pack(...)[1]
 dofile(NTCS_Pharmacy.Path.."/Lua/Library/NeurotraumaLib.lua")
 NTCS.Info.RegisterAddon(NTCS_Pharmacy)
 
-local NTLuaEnabledMsg = "Error loading NTCS Cybernetics: Lua Neurotrauma is enabled!"
-local NTCSNotEnabledMsg = "Error loading NTCS Cybernetics: It appears Neurotrauma CS isn't loaded!"
+local NTLuaEnabledMsg = "Error loading NTCS Pharmacy: Lua Neurotrauma is enabled!"
+local NTCSNotEnabledMsg = "Error loading NTCS Pharmacy: It appears Neurotrauma CS isn't loaded!"
 
 -- Serverside + Singleplayer code
 if (Game.IsMultiplayer and SERVER) or not Game.IsMultiplayer then
@@ -34,7 +34,7 @@ if (Game.IsMultiplayer and SERVER) or not Game.IsMultiplayer then
 
     Timer.Wait(function()
         -- Symbiote patch for pill effects with calyxanide ingredient / husk cure combo
-        if NTS ~= nil then 
+        if NTCS_Symbiote ~= nil then 
             dofile(NTCS_Pharmacy.Path.."/Lua/Scripts/SymbiotePatch.lua")
         end
     end,1)
