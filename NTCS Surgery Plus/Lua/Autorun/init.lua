@@ -8,6 +8,9 @@ NTCS_SurgeryPlus.Path = table.pack(...)[1]
 dofile(NTCS_SurgeryPlus.Path.."/Lua/Library/NeurotraumaLib.lua")
 NTCS.Info.RegisterAddon(NTCS_SurgeryPlus)
 
+-- Runs on the server and on clients: removes the old extra job tag from surgeon cards
+dofile(NTCS_SurgeryPlus.Path .. "/Lua/Scripts/IdCardJobTag.lua")
+
 local NTLuaEnabledMsg = "Error loading NTCS Cybernetics: Lua Neurotrauma is enabled!"
 local NTCSNotEnabledMsg = "Error loading NTCS Cybernetics: It appears Neurotrauma CS isn't loaded!"
 

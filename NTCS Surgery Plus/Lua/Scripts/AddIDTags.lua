@@ -1,15 +1,12 @@
 TagsToAdd = { "id_medic", "id_medical", "id_medicaldoctor", "med" }
 
 function upgradeIDCard(instance, ptable)
-	item = instance.item
+	local item = instance.item
 	if item.HasTag("jobid:surgeon") then
-		updated = false
+		local updated = false
 
-		-- Has to be added before to preserve the job identification
-		if not item.HasTag("jobid:medicaldoctor") then
-			item.Tags = "jobid:medicaldoctor," .. item.Tags
-			updated = true
-		end
+		-- jobid:medicaldoctor is no longer added: a card must have only one jobid tag
+		-- (see IdCardJobTag.lua). Access checks accept id_medical / med instead.
 
 		for i in TagsToAdd do
 			if not item.HasTag(i) then
