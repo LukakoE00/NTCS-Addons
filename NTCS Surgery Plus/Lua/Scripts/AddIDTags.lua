@@ -1,9 +1,9 @@
-TagsToAdd = { "id_medic", "id_medical", "id_medicaldoctor", "med" }
+local TagsToAdd = { "id_medic", "id_medical", "id_medicaldoctor", "med" }
 
-function upgradeIDCard(instance, ptable)
-	item = instance.item
+local function upgradeIDCard(instance, ptable)
+	local item = instance.item
 	if item.HasTag("jobid:surgeon") then
-		updated = false
+		local updated = false
 
 		-- Has to be added before to preserve the job identification
 		if not item.HasTag("jobid:medicaldoctor") then
@@ -11,7 +11,7 @@ function upgradeIDCard(instance, ptable)
 			updated = true
 		end
 
-		for i in TagsToAdd do
+		for _, i in ipairs(TagsToAdd) do
 			if not item.HasTag(i) then
 				item.AddTag(i)
 				updated = true

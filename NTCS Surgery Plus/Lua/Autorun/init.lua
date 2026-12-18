@@ -8,8 +8,8 @@ NTCS_SurgeryPlus.Path = table.pack(...)[1]
 dofile(NTCS_SurgeryPlus.Path.."/Lua/Library/NeurotraumaLib.lua")
 NTCS.Info.RegisterAddon(NTCS_SurgeryPlus)
 
-local NTLuaEnabledMsg = "Error loading NTCS Cybernetics: Lua Neurotrauma is enabled!"
-local NTCSNotEnabledMsg = "Error loading NTCS Cybernetics: It appears Neurotrauma CS isn't loaded!"
+local NTLuaEnabledMsg = "Error loading NTCS Surgery Plus: Lua Neurotrauma is enabled!"
+local NTCSNotEnabledMsg = "Error loading NTCS Surgery Plus: It appears Neurotrauma CS isn't loaded!"
 
 -- Serverside + Singleplayer code
 if (Game.IsMultiplayer and SERVER) or not Game.IsMultiplayer then
@@ -35,13 +35,13 @@ if (Game.IsMultiplayer and SERVER) or not Game.IsMultiplayer then
 		dofile(NTCS_SurgeryPlus.Path .. "/Lua/Scripts/DoctorSkill.lua")
 
 		-- Hook a function to NTCS Pre-HumanUpdate
-		Hook.Add("Neurotrauma.HumanUpdate.PreHook", "NTCS_Cybernetics.UpdateHuman", function(character, deltaTime)
+		Hook.Add("Neurotrauma.HumanUpdate.PreHook", "NTCS_SurgeryPlus.PreUpdateHuman", function(character, deltaTime)
 			if character == nil or character.Human == nil or character.Human.Removed then return end
 			NTCS_SurgeryPlus.PreUpdateHuman(character.Human, deltaTime)
 		end)
 
 		-- Hook a function to NTCS Post-HumanUpdate
-		Hook.Add("Neurotrauma.HumanUpdate.PostHook", "NTCS_Cybernetics.UpdateHuman", function(character, deltaTime)
+		Hook.Add("Neurotrauma.HumanUpdate.PostHook", "NTCS_SurgeryPlus.PostUpdateHuman", function(character, deltaTime)
 			if character == nil or character.Human == nil or character.Human.Removed then return end
 			NTCS_SurgeryPlus.PostUpdateHuman(character.Human, deltaTime)
 		end)

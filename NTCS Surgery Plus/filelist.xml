@@ -7,7 +7,7 @@
   <Afflictions file="%ModDir%/XML/Afflictions/Afflictions.xml" />
 
   <!-- Items -->
-  <Item file="%ModDir%/XML//Items/BodyParts.xml" />
+  <Item file="%ModDir%/XML/Items/BodyParts.xml" />
   <Item file="%ModDir%/XML/Items/Consumables.xml" />
   <Item file="%ModDir%/XML/Items/OtherEquipment.xml" />
   <Item file="%ModDir%/XML/Items/Overrides.xml" />

@@ -143,6 +143,33 @@ end
 
 itemLoader:Register("artificialbrain", ArtificialBrain)
 
+local EndocrineTalents = {
+	"aggressiveengineering", "crisismanagement", "cannedheat", "doubleduty", "firemanscarry", "fieldmedic",
+	"multitasker", "aceofalltrades", "stillkicking", "drunkensailor", "trustedcaptain", "downwiththeship",
+	"physicalconditioning", "beatcop", "commando", "justascratch", "intheflow", "collegeathletics",
+}
+local function ApplyEndocrineBoost(character)
+	if character.Info == nil then return end
+	local talentTree = TalentTree.JobTalentTrees[character.Info.Job.Prefab.Identifier.Value]
+	if talentTree == nil then return end
+	-- don't give talents the character could unlock in their own tree, or already has
+	local disallowed = {}
+	for talent in talentTree.AllTalentIdentifiers do
+		disallowed[talent.Value] = true
+	end
+	for talent in character.Info.UnlockedTalents do
+		disallowed[talent.Value] = true
+	end
+
+	local viable = {}
+	for _, talent in ipairs(EndocrineTalents) do
+		if not disallowed[talent] then table.insert(viable, talent) end
+	end
+	if #viable <= 0 then return end
+
+	character.GiveTalent(Identifier(viable[math.random(#viable)]), true)
+end
+
 -- Experimental Treatment
 local ExperimentalTreatment = function(d)
 	local item = d.item
@@ -154,7 +181,7 @@ local ExperimentalTreatment = function(d)
 
 	-- endocrine booster
 	if NTCS.HF.Chance(1 / 25) then
-		NTCS.HF.ApplyEndocrineBoost(targetCharacter)
+		ApplyEndocrineBoost(targetCharacter)
 	end
 
 	local weightsum = 0
@@ -307,7 +334,7 @@ local TriageTagAutomatic = function(d)
 
 	-- rads
 	local rads = NTCS.HF.GetAfflictionStrength(targetCharacter, "radiationsickness", 0)
-	fuckedness = math.max(fuckedness + math.max(0, rads - 25) * 0.2, math.min(rads, 25, 0) * 1.5)
+	fuckedness = math.max(fuckedness + math.max(0, rads - 25) * 0.2, (rads >= 25 and rads or 0) * 1.5)
 
 	-- hypoxemia
 	local hypoxemia = NTCS.HF.GetAfflictionStrength(targetCharacter, "hypoxemia", 0)

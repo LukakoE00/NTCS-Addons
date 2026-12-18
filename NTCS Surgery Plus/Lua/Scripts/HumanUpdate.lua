@@ -99,8 +99,8 @@ function NTCS_SurgeryPlus.PreUpdateHuman(character)
 
 	-- artificial brain
 	local NTHuman = NTCS.Human.getNTHumanFromCharacter(character)
-	if NTCS.HF.HasAffliction(character, "artificialbrain") then
-		NTHuman.SetSymptomTrue(character, "unconsciousness", 2)
+	if NTHuman ~= nil and NTCS.HF.HasAffliction(character, "artificialbrain") then
+		NTHuman:SetSymptomTrue("unconsciousness", 2)
 	end
 end
 
