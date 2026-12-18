@@ -20,7 +20,7 @@ itemLoader:Register("orbitoclast", function (d)
         not NTCS.HF.GetSurgerySkillRequirementMet(usingCharacter.Human, 60)
     then
         targetCharacter:AddAfflictionLimb("severepainlite", targetLimb.type, 5)
-        targetCharacter:AddAfflictionLimb("pain_extremity", targetLimb.type, 100)
+        targetCharacter:SetSymptomTrue("intensepain", 10, targetLimb.type)
 
         targetCharacter:AddAfflictionLimb("bleeding", targetLimb.type, math.random(1,20))
         
@@ -54,14 +54,14 @@ itemLoader:Register("surgicalhammer", function (d)
         not NTCS.HF.CanPerformSurgeryOn(targetCharacter.Human)
     then
         targetCharacter:AddAfflictionLimb("severepainlite", targetLimb.type, 5)
-        targetCharacter:AddAfflictionLimb("pain_extremity", targetLimb.type, 100)
+        targetCharacter:SetSymptomTrue("intensepain", 10, targetLimb.type)
     end
 
     if --skill check
 			not NTCS.HF.GetSurgerySkillRequirementMet(usingCharacter.Human, 60)
     then
         targetCharacter:AddAfflictionLimb("severepainlite", targetLimb.type, 5)
-        targetCharacter:AddAfflictionLimb("pain_extremity", targetLimb.type, 100)
+        targetCharacter:SetSymptomTrue("intensepain", 10, targetLimb.type)
         
         targetCharacter:AddAfflictionLimb("bleeding", targetLimb.type, math.random(1,10))
         

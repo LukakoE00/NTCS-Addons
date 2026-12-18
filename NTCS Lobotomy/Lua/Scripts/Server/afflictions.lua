@@ -53,7 +53,7 @@ affLoader:Register(
     :IsLimbSpecific(true)
     :SetUpdateAction(function(C, ID, Limb, dT) -- Chance based affliction stay on HIGH priority to not skew the chances
         if NTCS.HF.Chance(0.05) then
-            C:AddAffliction("unconsciousness", 100)
+            C:SetSymptomTrue("unconsciousness", 5)
         end
     end)
     :Build()
@@ -66,12 +66,12 @@ affLoader:Register(
     :SetPriority(NTCS.AfflictionsPriority.LOW)
     :SetUpdateAction(function(C, ID, Limb, dT)
         if not C:HasAffliction("analgesia") and not C:HasAffliction("lobo_nopain") then
-            C:AddAfflictionLimb("pain_extremity", LimbType.Head, 100) --head
-            C:AddAfflictionLimb("pain_extremity", LimbType.Torso, 100) --torso
-            C:AddAfflictionLimb("pain_extremity", LimbType.RightArm, 100) --right arm
-            C:AddAfflictionLimb("pain_extremity", LimbType.LeftArm, 100) --left arm
-            C:AddAfflictionLimb("pain_extremity", LimbType.RightLeg, 100) --right leg
-            C:AddAfflictionLimb("pain_extremity", LimbType.LeftLeg, 100) --left leg
+            C:SetSymptomTrue("intensepain", 4, LimbType.Head) --head
+            C:SetSymptomTrue("intensepain", 4, LimbType.Torso) --torso
+            C:SetSymptomTrue("intensepain", 4, LimbType.RightArm) --right arm
+            C:SetSymptomTrue("intensepain", 4, LimbType.LeftArm) --left arm
+            C:SetSymptomTrue("intensepain", 4, LimbType.RightLeg) --right leg
+            C:SetSymptomTrue("intensepain", 4, LimbType.LeftLeg) --left leg
         end
     end)
     :Build()
