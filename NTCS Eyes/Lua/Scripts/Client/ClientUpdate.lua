@@ -112,7 +112,7 @@ NTCS_Eyes.ClientEffects = {
 local configValue = nil
 
 --receive response for config value (clientSend.lua)
-Networking.Receive("SendConfigValue", function(message, client)
+Networking.Receive("NTCS_Eyes.SendConfigValue", function(message, client)
 	configValue = tonumber(message.ReadString())
 	--print(configValue)
 end)

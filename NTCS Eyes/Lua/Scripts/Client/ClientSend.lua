@@ -5,7 +5,7 @@ function NTCS_Eyes.PlayScannerSound(target)
 		return
 	end
 
-	local message = Networking.Start(NTCS_Eyes.ScannerActive and "PlayScannerSoundFail" or "PlayScannerSound")
+	local message = Networking.Start(NTCS_Eyes.ScannerActive and "NTCS_Eyes.PlayScannerSoundFail" or "NTCS_Eyes.PlayScannerSound")
 	message.WriteString(target.ID)
 	Networking.Send(message)
 end
@@ -16,13 +16,13 @@ function NTCS_Eyes.PlayBeepSound(target)
 		NTCS.HF.GiveItem(target, "misc_sfx_beep")
 		return
 	end
-	local message = Networking.Start("PlayBeepSound")
+	local message = Networking.Start("NTCS_Eyes.PlayBeepSound")
 	message.WriteString(target.ID)
 	Networking.Send(message)
 end
 
 --send a request to get config values
 function NTCS_Eyes.GetConfigValue()
-	local message = Networking.Start("GetConfigValue")
+	local message = Networking.Start("NTCS_Eyes.GetConfigValue")
 	Networking.Send(message)
 end

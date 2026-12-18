@@ -9,21 +9,21 @@ local function handleSound(message, itemIdentifier)
 	end
 end
 
-Networking.Receive("PlayScannerSound", function(message, client)
+Networking.Receive("NTCS_Eyes.PlayScannerSound", function(message, client)
 	handleSound(message, "misc_sfx_selfscan")
 end)
 
-Networking.Receive("PlayScannerSoundFail", function(message, client)
+Networking.Receive("NTCS_Eyes.PlayScannerSoundFail", function(message, client)
 	handleSound(message, "misc_sfx_fail")
 end)
 
-Networking.Receive("PlayBeepSound", function(message, client)
+Networking.Receive("NTCS_Eyes.PlayBeepSound", function(message, client)
 	handleSound(message, "misc_sfx_beep")
 end)
 
 --config request receival
-Networking.Receive("GetConfigValue", function(message, client)
-	local message = Networking.Start("SendConfigValue")
-	message.WriteString(NTCS.Config.Get("NTCS_Eyes_lightBoost", 0))
-	Networking.Send(message)
+Networking.Receive("NTCS_Eyes.GetConfigValue", function(message, client)
+	local reply = Networking.Start("NTCS_Eyes.SendConfigValue")
+	reply.WriteString(tostring(NTCS.Config.Get("NTCS_Eyes_lightBoost", 0)))
+	Networking.Send(reply, client.Connection)
 end)
