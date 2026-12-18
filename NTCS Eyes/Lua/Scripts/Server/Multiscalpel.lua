@@ -25,7 +25,7 @@ end)
 local Multiscalpel = function (d)
 
 	local item = d.item
-	local limbtype = NTCS.HF.NormalizeLimbType(d.targetLimb.type)
+	local limbtype = d.targetLimb and NTCS.HF.NormalizeLimbType(d.targetLimb.type)
 	local mode = GetMultiscalpelMode(item)
 
 	if mode == "eye" then
@@ -40,13 +40,13 @@ local Multiscalpel = function (d)
 
 	-- Speedflex on the head: the C# side runs the brain scalpel, we add the eye scalpel
 	if mode == "speedflex" and limbtype == LimbType.Head then
-		itemLoader:CallOld("multiscalpel", "Neurotrauma C#", d)
+		itemLoader:CallPrevious("multiscalpel", d)
 		NTCS_Eyes.EyeScalpel(d)
 		return
 	end
 
 	-- Everything else is unchanged
-	itemLoader:CallOld("multiscalpel", "Neurotrauma C#", d)
+	itemLoader:CallPrevious("multiscalpel", d)
 end
 
 itemLoader:Override("multiscalpel", Multiscalpel)
