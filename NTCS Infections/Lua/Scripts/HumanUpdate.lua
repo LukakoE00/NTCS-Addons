@@ -186,24 +186,24 @@ end):Build()
 AfflictionLoader:Override(SepsisOverride)
 
 -- Override to change how infections are received (no longer directly to sepsis)
-local ForeignBodyOverride = AfflictionBuilder:New("foreignbody"):IsLimbSpecific(true):SetUpdateAction(function(C, Identifier, Limb, DeltaT)
-    
+local ForeignBodyOverride = AfflictionBuilder:New("foreignbody"):IsConst(true):IsLimbSpecific(true):SetUpdateAction(function(C, Identifier, Limb, DeltaT)
+
     local strength = C:GetAfflictionStrengthLimb(Identifier, Limb)
 
-    if not (strength > 0) then return end
-
-    if strength < 15 then
-        C:AddAfflictionLimb(Identifier, Limb, (-0.05 * C:GetFloatStat("healingrate") * DeltaT))
-    end
-
-    -- check for arterial cut triggers and foreign body sepsis
     -- Only counts from 20 up (old Lua NT HF.Minimum, not math.min)
     local foreignbodyabove20 = 0
     if strength >= 20 then foreignbodyabove20 = strength end
     local foreignbodycutchance = ((foreignbodyabove20 / 100) ^ 6) * 0.5
-    
-    if C:GetAfflictionStrengthLimb("bleeding", Limb) > 80 or NTCS.HF.Chance(foreignbodycutchance) then
-        NTCS.HF.ArteryCutLimb(C.Human, Limb)
+
+    if strength > 0 then
+        if strength < 15 then
+            C:AddAfflictionLimb(Identifier, Limb, (-0.05 * C:GetFloatStat("healingrate") * DeltaT))
+        end
+
+        -- check for arterial cut triggers
+        if C:GetAfflictionStrengthLimb("bleeding", Limb) > 80 or NTCS.HF.Chance(foreignbodycutchance) then
+            NTCS.HF.ArteryCutLimb(C.Human, Limb)
+        end
     end
 
     -- infection chance
@@ -222,12 +222,12 @@ local ForeignBodyOverride = AfflictionBuilder:New("foreignbody"):IsLimbSpecific(
 
     local infchance = g / 400 + iw / 1000 + foreignbodycutchance
 
-    if (not NTCS_Infections.LimbIsInfected(C.Human, Limb) and NTCS.HF.Chance(infchance)) then
+    if (not C:GetBoolStat("stasis") and not NTCS_Infections.LimbIsInfected(C.Human, Limb) and NTCS.HF.Chance(infchance)) then
         NTCS_Infections.InfectCharacterRandom(C.Human, Limb)
     end
 
     -- Infected wounds and immunity loss, as in Neurotrauma CS. Does not progress in stasis
-    if C:GetBoolStat("stasis") then return end
+    if not (strength > 0) or C:GetBoolStat("stasis") then return end
 
     local infectindex = strength / 40 * DeltaT
     C:AddAfflictionLimb("infectedwound", Limb, infectindex / 5)
