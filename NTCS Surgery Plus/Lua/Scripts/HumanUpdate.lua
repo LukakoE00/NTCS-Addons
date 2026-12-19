@@ -133,6 +133,7 @@ end
 
 -- this function can be overriden by other mods
 -- nudge nudge, wink wink
-function NTCS_SurgeryPlus.TriggerUnsterilityEvent(character)
+-- only set the default if not already overridden (Infections may load first)
+NTCS_SurgeryPlus.TriggerUnsterilityEvent = NTCS_SurgeryPlus.TriggerUnsterilityEvent or function(character)
 	NTCS.HF.AddAffliction(character, "sepsis", 1)
 end
