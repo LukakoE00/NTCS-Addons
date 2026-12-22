@@ -733,7 +733,7 @@ affLoader:Register(
 				C:SetAfflictionLimb("d3_frostbite",Limb,0)
 				C:SetAfflictionLimb("d2_frostbite",Limb,24.9)
 				C:AddAfflictionLimb("chilblains",Limb,CalculateChilblains(Limb,C.Human))
-				C:SetAfflictionLimb("pain_extremity",Limb,10)
+				C:SetSymptomTrue("intensepain",2,Limb)
 				C:SetAfflictionLimb("inflammation",Limb,10)
 			end
 
@@ -808,8 +808,8 @@ affLoader:Register(
 
 			C:AddAffliction("bloodpressure",BloodPressureIncrease * dT)
 
-			C:AddAffliction(ID,
-				-((BloodClotDissolvingRate 
+			C:AddAfflictionLimb(ID,Limb,
+				-((BloodClotDissolvingRate
 					* (C:GetAfflictionStrength("thrombolytics")/10)
 						- C:GetAfflictionStrength("acidosis")/1000
 							+ C:GetAfflictionStrength("alkalosis")/1000
