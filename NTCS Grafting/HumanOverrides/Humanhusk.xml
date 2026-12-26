@@ -17,12 +17,12 @@
     <huskappendage affliction="grafting_TigerThresherJaw" path="%ModDir%/XML/CreatureAppendages/TigerThresher_Jaw.xml" onlyfromafflictions="true" />
     <huskappendage affliction="grafting_TigerThresherTail" path="%ModDir%/XML/CreatureAppendages/TigerThresher_Tail.xml" onlyfromafflictions="true" />
     <huskappendage affliction="grafting_BoneThresherJaw" path="%ModDir%/XML/CreatureAppendages/BoneThresher_Jaw.xml" onlyfromafflictions="true" />
-    <huskappendage affliction="grafting_MolochHead" path="%ModDir%/XML/CreatureAppendages/Moloch_Head" onlyfromafflictions="true" />
-    <huskappendage affliction="grafting_MolochHeadCrackedSprite" path="%ModDir%/XML/CreatureAppendages/Moloch_HeadCracked" onlyfromafflictions="true" />
-    <huskappendage affliction="grafting_WatcherEyes" path="%ModDir%/XML/CreatureAppendages/Watcher_Eye" onlyfromafflictions="true" />
-    <huskappendage affliction="grafting_LatcherTongue" path="%ModDir%/XML/CreatureAppendages/Latcher_Tongue" onlyfromafflictions="true" />
-    <huskappendage affliction="grafting_CharybdisJaw" path="%ModDir%/XML/CreatureAppendages/Charybdis_Jaw" onlyfromafflictions="true" />
-    <huskappendage affliction="grafting_OrangeboyTail" path="%ModDir%/XML/CreatureAppendages/Orangeboy_Tail" onlyfromafflictions="true" />
+    <huskappendage affliction="grafting_MolochHead" path="%ModDir%/XML/CreatureAppendages/Moloch_Head.xml" onlyfromafflictions="true" />
+    <huskappendage affliction="grafting_MolochHeadCrackedSprite" path="%ModDir%/XML/CreatureAppendages/Moloch_HeadCracked.xml" onlyfromafflictions="true" />
+    <huskappendage affliction="grafting_WatcherEyes" path="%ModDir%/XML/CreatureAppendages/Watcher_Eye.xml" onlyfromafflictions="true" />
+    <huskappendage affliction="grafting_LatcherTongue" path="%ModDir%/XML/CreatureAppendages/Latcher_Tongue.xml" onlyfromafflictions="true" />
+    <huskappendage affliction="grafting_CharybdisJaw" path="%ModDir%/XML/CreatureAppendages/Charybdis_Jaw.xml" onlyfromafflictions="true" />
+    <huskappendage affliction="grafting_OrangeboyTail" path="%ModDir%/XML/CreatureAppendages/Orangeboy_Tail.xml" onlyfromafflictions="true" />
     <!-- Grafting -->
 
     <bloodemitter particle="blood" particleamount="5" anglemin="0" anglemax="0" scalemin="1" scalemax="1" velocitymin="0" velocitymax="0" emitinterval="0" particlespersecond="0" highqualitycollisiondetection="False" copyentityangle="False" />
