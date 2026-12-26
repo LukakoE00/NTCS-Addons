@@ -1,7 +1,7 @@
 NTCS_Grafting = {}
 NTCS_Grafting.Name = "Grafting"
-NTCS_Grafting.Version = "A1.0.0"
-NTCS_Grafting.VersionNum = 01000000
+NTCS_Grafting.Version = "1.0.10"
+NTCS_Grafting.VersionNum = 01000100
 NTCS_Grafting.Path = table.pack(...)[1]
 
 -- Initialise C# Classes needed

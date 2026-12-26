@@ -1,18 +1,18 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <huskappendage>
-  <limb name="Husk arm 1" id="400" height="80" width="307" density="0.1" ignorecollisions="False" flip="True" scale="0.4" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="2" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
+  <limb name="Husk arm 1" healthindex="1" id="400" height="80" width="307" density="0.1" ignorecollisions="False" flip="True" scale="0.4" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="2" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
     <damagemodifier armorsector="0,360" afflictiontypes="damage" damagemultiplier="0.9" />
     <damagemodifier armorsector="0,360" afflictiontypes="bleeding" damagemultiplier="0.9" />
     <damagemodifier armorsector="0,360" afflictiontypes="burn" damagemultiplier="0.9" />
     <sprite texture="Content/Characters/Husk_chimera/Husk_chimera.png" sourcerect="380,0,307,80" depth="0.1" origin="0.5,0.5" ignoretint="false" />
   </limb>
-  <limb name="Husk arm 2" id="401" height="77" width="335" density="0.05" AngularDamping="30" ignorecollisions="False" flip="True" scale="0.4" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="2" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
+  <limb name="Husk arm 2" healthindex="1" id="401" height="77" width="335" density="0.05" AngularDamping="30" ignorecollisions="False" flip="True" scale="0.4" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="2" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
     <damagemodifier armorsector="0,360" afflictiontypes="damage" damagemultiplier="0.9" />
     <damagemodifier armorsector="0,360" afflictiontypes="bleeding" damagemultiplier="0.9" />
     <damagemodifier armorsector="0,360" afflictiontypes="burn" damagemultiplier="0.9" />
     <sprite texture="Content/Characters/Husk_chimera/Husk_chimera.png" sourcerect="220,420,335,77" depth="0.1" origin="0.5,0.5" ignoretint="false" />
   </limb>
-  <limb name="Husk arm 3" id="402" height="371" width="120" density="0.1" ignorecollisions="False" flip="True" scale="0.4" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="5" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
+  <limb name="Husk arm 3" healthindex="1" id="402" height="371" width="120" density="0.1" ignorecollisions="False" flip="True" scale="0.4" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="5" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
     <damagemodifier armorsector="0,360" afflictiontypes="damage" damagemultiplier="0.9" />
     <damagemodifier armorsector="0,360" afflictiontypes="bleeding" damagemultiplier="0.9" />
     <damagemodifier armorsector="0,360" afflictiontypes="burn" damagemultiplier="0.9" />

@@ -1,24 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <huskappendage>
-  <limb name="Tiger Thresher Tail 1" id="601" height="145" width="170" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="6" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
+  <limb name="Tiger Thresher Tail 1" healthindex="1" id="601" height="145" width="170" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="6" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
     <damagemodifier armorsector="0,360" afflictiontypes="damage" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="bleeding" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="burn" damagemultiplier="1.0" />
     <sprite texture="%ModDir%/Images/tigerThresherTailParts.png" sourcerect="7,4,57,43" depth="0.1" origin="0.5,0.5" ignoretint="false" />
   </limb>
-  <limb name="Tiger Thresher Tail 2" id="602" height="105" width="125" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="6" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
+  <limb name="Tiger Thresher Tail 2" healthindex="1" id="602" height="105" width="125" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="6" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
     <damagemodifier armorsector="0,360" afflictiontypes="damage" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="bleeding" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="burn" damagemultiplier="1.0" />
     <sprite texture="%ModDir%/Images/tigerThresherTailParts.png" sourcerect="8,51,66,21" depth="0.1" origin="0.5,0.5" ignoretint="false" />
   </limb>
-  <limb name="Tiger Thresher Tail 3" id="603" height="65" width="85" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="6" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
+  <limb name="Tiger Thresher Tail 3" healthindex="1" id="603" height="65" width="85" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="6" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
     <damagemodifier armorsector="0,360" afflictiontypes="damage" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="bleeding" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="burn" damagemultiplier="1.0" />
     <sprite texture="%ModDir%/Images/tigerThresherTailParts.png" sourcerect="73,18,41,15" depth="0.1" origin="0.5,0.5" ignoretint="false" />
   </limb>
-  <limb name="Tiger Thresher Tail 4" id="604" height="50" width="85" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="7" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
+  <limb name="Tiger Thresher Tail 4" healthindex="1" id="604" height="50" width="85" density="1" ignorecollisions="False" flip="True" scale="1.0" SpriteOrientation="0" ConstantTorque="0" ConstantAngle="0" BlinkFrequency="1.0" BlinkDuration="0.25" BlinkDurationOut="0.25" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="-180" BlinkForce="7" BlinkTransitionIn="EaseIn" BlinkTransitionOut="EaseOut">
     <damagemodifier armorsector="0,360" afflictiontypes="damage" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="bleeding" damagemultiplier="1.0" />
     <damagemodifier armorsector="0,360" afflictiontypes="burn" damagemultiplier="1.0" />
