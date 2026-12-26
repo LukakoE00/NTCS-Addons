@@ -1,7 +1,7 @@
 NTCS_Infections = {}
 NTCS_Infections.Name = "Infections"
-NTCS_Infections.Version = "1.0.4"
-NTCS_Infections.VersionNum = 01000040
+NTCS_Infections.Version = "1.0.6"
+NTCS_Infections.VersionNum = 01000060
 NTCS_Infections.Path=table.pack(...)[1]
 
 -- Initialise C# Classes needed

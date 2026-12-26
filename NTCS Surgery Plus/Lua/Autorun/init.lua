@@ -1,7 +1,7 @@
 NTCS_SurgeryPlus = {}
 NTCS_SurgeryPlus.Name = "Surgery Plus"
-NTCS_SurgeryPlus.Version = "A1.0.0"
-NTCS_SurgeryPlus.VersionNum = 01000000
+NTCS_SurgeryPlus.Version = "1.0.7"
+NTCS_SurgeryPlus.VersionNum = 01000070
 NTCS_SurgeryPlus.Path = table.pack(...)[1]
 
 -- Initialise C# Classes needed

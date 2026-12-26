@@ -1,8 +1,8 @@
 
 NTCS_Pharmacy = {}
 NTCS_Pharmacy.Name="Pharmacy"
-NTCS_Pharmacy.Version = "1.0.2h1"
-NTCS_Pharmacy.VersionNum = 01000022
+NTCS_Pharmacy.Version = "1.0.5"
+NTCS_Pharmacy.VersionNum = 0100005
 NTCS_Pharmacy.Path = table.pack(...)[1]
 
 -- Initialise C# Classes needed

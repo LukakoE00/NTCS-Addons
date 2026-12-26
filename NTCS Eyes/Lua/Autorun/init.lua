@@ -1,7 +1,7 @@
 NTCS_Eyes = {} 
 NTCS_Eyes.Name = "Eyes"
-NTCS_Eyes.Version = "1.0.0"
-NTCS_Eyes.VersionNum = 01000000
+NTCS_Eyes.Version = "1.0.8"
+NTCS_Eyes.VersionNum = 01000080
 NTCS_Eyes.Path = table.pack(...)[1]
 
 dofile(NTCS_Eyes.Path.."/Lua/Library/NeurotraumaLib.lua")
