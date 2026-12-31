@@ -254,6 +254,8 @@ itemLoader:Override("screwdriverdementonite", function (d)
 	Screwdriver(d)
 end)
 
+itemLoader:Register("utilityarm_screwdriver", Screwdriver)
+
 -- TO DO
 -- ADD THE REPAIR PACKS SCREWDRIVER FUNCTIONALITY
 -- TO DO
@@ -316,6 +318,7 @@ local WeldingTool = function (d)
 end
 
 itemLoader:Register("weldingtool", WeldingTool)
+itemLoader:Register("utilityarm_weldingtool", WeldingTool)
 
 -- ==================== Tool Usage - EK Mod Compatibility ====================
 -- Hull Repair Kit
